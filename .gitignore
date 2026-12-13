@@ -1,0 +1,5 @@
+*.pem
+*.key
+.env
+*.csv
+Thumbs.db
